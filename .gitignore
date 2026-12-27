@@ -1,0 +1,59 @@
+HELP.md
+target/
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+ebank-bot/src/main/resources/application.properties
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
+
+**/application.properties
+
+
+### Secrets ###
+.env
+.env.*
+!.env.example
+**/application-secret.properties
+**/application-secrets.properties
+
+### API Keys ###
+secrets/
+credentials/
+
+### JVM crash logs ###
+hs_err_pid*.log
+
+### Runtime data & local helper files ###
+data/*.mv.db
+data/*.trace.db
+replacements.txt
+
+### Node / Angular generated outputs ###
+node_modules/
+.angular/
